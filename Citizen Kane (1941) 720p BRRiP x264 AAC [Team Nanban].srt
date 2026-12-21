@@ -1516,7 +1516,7 @@ Não tem interesse?
 o New York Inquirer.
 
 335
-00:23:00,189 --> 00:24:03,024
+00:24:00,189 --> 00:24:03,024
 Um pequeno jornal que adquirimos
 em um processo de execução de dívida.
 
@@ -2332,7 +2332,7 @@ BERNSTEIN: Stein.
 - Sr. Carter, este é o seu escritório?
 
 515
-00:34:03,185 --> 00:35:07,271
+00:35:03,185 --> 00:35:07,271
 Meu pequeno refúgio particular
 está à sua disposição.
 
@@ -2421,31 +2421,31 @@ há nada sobre isso no Inquirer?
 Nós publicamos um jornal...
 
 534
-00:35:01,660 --> 00:36:04,578
+00:36:01,660 --> 00:36:04,578
 - Estou morrendo de fome.
 ...não um tabloide sensacionalista.
 
 535
-00:35:05,455 --> 00:36:06,622
+00:36:05,455 --> 00:36:06,622
 Tudo bem.
 
 536
-00:35:06,790 --> 00:36:10,709
+00:36:06,790 --> 00:36:10,709
 Sr. Carter, veja só: uma manchete de três colunas
 no Chronicle.
 
 537
-00:35:10,877 --> 00:36:13,295
+00:36:10,877 --> 00:36:13,295
 Por que o Inquirer não tem
 uma manchete de três colunas?
 
 538
-00:35:13,463 --> 00:36:14,880
+00:36:13,463 --> 00:36:14,880
 - A notícia não era importante o suficiente.
 - Hum-hum.
 
 539
-00:35:15,048 --> 00:36:19,677
+00:36:15,048 --> 00:36:19,677
 Sr. Carter, se a manchete for grande o
 suficiente, ela torna a notícia importante o suficiente. 
 
@@ -3218,12 +3218,13 @@ Ele não está.
 
 706
 00:46:08,516 --> 00:46:12,144
-Ele está colecionando alguém
-que coleciona diamantes. 
+Ele está colecionando alguém que
+coleciona diamantes.
 
 707
-00:46:12,603 ​​--> 00:46:15,689
-De qualquer forma, ele não está colecionando apenas estátuas.
+00:46:12,603 --> 00:46:15,689
+De qualquer forma, ele não está
+colecionando apenas estátuas.
 
 708
 00:46:17,775 --> 00:46:19,818
@@ -3284,31 +3285,31 @@ Sr. Kane, em nome de todos os funcionários
 do Inquirer...
 
 721
-00:46:02,528 --> 00:47:06,031
+00:47:02,528 --> 00:47:06,031
 Sr. Bernstein, muito obrigado a todos, eu...
 
 722
-00:46:06,908 --> 00:47:11,036
+00:47:06,908 --> 00:47:11,036
 Sinto muito, não posso aceitar agora.
 
 723
-00:46:11,204 --> 00:47:12,662
+00:47:11,204 --> 00:47:12,662
 Adeus.
 
 724
-00:46:13,331 --> 00:47:15,540
+00:47:13,331 --> 00:47:15,540
 Nossa, ele estava com muita pressa.
 
 725
-00:46:15,708 --> 00:47:18,585
+00:47:15,708 --> 00:47:18,585
 Ei, pessoal, olhem aqui.
 
 726
-00:46:18,753 --> 00:47:20,712
+00:47:18,753 --> 00:47:20,712
 Vamos até a janela.
 
 727
-00:46:20,922 --> 00:47:23,757
+00:47:20,922 --> 00:47:23,757
 - Sr. Leland! Sr. Bernstein!
 - Sim, Sra. Townsend? 
 
@@ -3356,7 +3357,8 @@ preciso nem lhe contar.
 
 737
 00:47:58,459 --> 00:48:01,211
-A Srta. Emily Norton não era exatamente uma "rosa".
+A Srta. Emily Norton não era
+exatamente uma " botão de rosa".
 
 738
 00:48:01,379 --> 00:48:03,630
@@ -5932,7 +5934,7 @@ Talvez eu possa esclarecê-lo um pouco.
 Sou uma autoridade no assunto "o que as pessoas vão pensar".
 
 1309
-01:27:53,028 --> 01:28:05,488
+01:28:03,028 --> 01:28:05,488
 Heh. Os jornais, por exemplo.
 
 1310
@@ -5942,7 +5944,7 @@ entre aqui e São Francisco.
 
 1311
 01:28:08,575 --> 01:28:09,992
-Está tudo bem, querido.
+Está tudo bem, querida.
 
 1312
 01:28:10,202 --> 01:28:12,703
@@ -6007,7 +6009,7 @@ MULHER: Acho isso terrível.
 
 1327
 01:31:10,173 --> 01:31:11,715
-[MULHER RE]
+[MULHER RI]
 
 1328
 01:31:15,887 --> 01:31:18,639
